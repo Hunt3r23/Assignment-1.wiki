@@ -6,7 +6,3 @@ This was the first time I have ever used Github and it took me a lot of time and
 In conclusion, this project has taught me a lot about GitHub and how to use it. I will use GitHub in the future on bigger projects of code.
 
 https://www.youtube.com/watch?v=UBLONzkmReE&t=430s
-/Users/huntersims/Desktop/Screen Shots/Screen Shot 2020-09-09 at 1.39.12 PM.png
-/Users/huntersims/Desktop/Screen Shots/Screen Shot 2020-09-09 at 1.41.00 PM.png
-/Users/huntersims/Desktop/Screen Shots/Screen Shot 2020-09-09 at 1.42.06 PM.png
-/Users/huntersims/Desktop/Screen Shots/Screen Shot 2020-09-09 at 1.46.11 PM.png
