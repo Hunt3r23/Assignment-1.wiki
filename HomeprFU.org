@@ -1,0 +1,18 @@
+Welcome to the Assignment-1 wiki!
+* Abstract
+In this assignment I will be talking about cyber security and how to keep your computer and documents safe. I will also be talking about online safety and how to keep your information safe.
+* Introduction
+In this article I will briefly tell you about some ways you can help keep yourself protect on the Internet. From tips of how you can keep yourself safer to different ways applications can help you keep yourself safe.The reason I want to write this article is to inform the public a little more about the importance of cyber security. 
+* Methodology 
+** Keeping yourself safe
+The best way to keep yourself safe is to track what you do online. First, limit the amount of information you share on social media. Sharing to much information on social media can make it easier for cyber criminals to find and steal your information. Creating strong passwords Is also a way to keep yourself safe. Stay away from passwords like password123. Mix letters, numbers, and symbols to help create a strong password that is harder for people to crack. Next, try to search in incognito mode and use more than one search engine. When you use incognito mode it, it deletes your search history and any cookies. This way people will not be able to see your search history. Also use different search engines. Most people rely only off of Google.Lastly, use a VPN (Virtual Private Network). A VPN changes your IP address so it is harder to track you. This is vary important if you plan on using a public network, as people can track down your personal IP address and get into your computer. 
+* Results
+If you use the simple tools I provided above, it will make it harder for people to find your personal information and keep you safer online. For most people, they do not know their personal information is stolen until it is too late. 
+* Conclusion
+Even though this is just the beginning of what you can do to keep yourself safe, it is very important for you to do your part in keeping yourself safe. 
+* Future Work
+In the future, I can talk about some examples of what I wrote, and other applications you can use to keep yourself safe. Like recommendations of VPN and talk about firewall protection as well as anti-virus applications.
+* References
+https://us.norton.com/internetsecurity-privacy-protecting-your-privacy-online.html
+
+
